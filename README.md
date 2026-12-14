@@ -242,8 +242,10 @@ To view a copy of this license, visit https://opensource.org/license/mit.
 The authors of the [AlzyFinder Platform](https://www.alzyfinder-platform.udec.cl) received public funding from the following funders:
 * Agencia Nacional de Investigación y Desarrollo (ANID) -  Fondo Nacional de Desarrollo Científico y Tecnológico (FONDECYT) – Chile (Grant No. 1220656) 
 
-If you make use of the [AlzyFinder Platform](https://www.alzyfinder-platform.udec.cl) material in scientific publications, please cite our respective articles:
+If you make use of the [AlzyFinder Platform](https://www.alzyfinder-platform.udec.cl) material in scientific publications, please cite our respective article:
 * <p>Valero-Rojas, J.; Ramírez, C.; Pacheco-Paternina, L.; Valenzuela-Hormazabal, P.; Santana, P.; González, J.; Gutiérrez-Bunster, T.; Valdés-Jiménez, A.; <b>Ramírez, D.</b> AlzyFinder: A Machine-Learning-Driven Platform for Ligand-Based Virtual Screening and Network Pharmacology. DOI: 10.1021/acs.jcim.4c01481. <a href="https://pubs.acs.org/doi/full/10.1021/acs.jcim.4c01481">JCIM</a>.</p>
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25196399.svg)](https://doi.org/10.5281/zenodo.25196399)
+
 
 It will help measure the impact of the [AlzyFinder Platform](https://www.alzyfinder-platform.udec.cl) and future funding!!!
 
